@@ -58,25 +58,66 @@
 #         res.append(n)
 # print(min(res))
 
-from string import printable as alph
-def c(n,s):
-    res = ''
-    while n:
-        res += alph[n % s]
-        n //= s
-    return res[::-1] if res else '0'
-ans = []
-for n in range(1, 1000):
-    n4=c(n,4)
-    a=sum(int(i) for i in n4)
-    if a%2==1:
-        n4='2'+n4+'0'
-    else:
-        n4 = n4 + n4[-2:]
-    r = int(n4, 4)
-    if r > 120 and r % 2 == 0:
-        ans.append(r)
-print(min(ans))
+# from string import printable as alph
+# def c(n,s):
+#     res = ''
+#     while n:
+#         res += alph[n % s]
+#         n //= s
+#     return res[::-1] if res else '0'
+# ans = []
+# for n in range(1, 1000):
+#     n4=c(n,4)
+#     a=sum(int(i) for i in n4)
+#     if a%2==1:
+#         n4='2'+n4+'0'
+#     else:
+#         n4 = n4 + n4[-2:]
+#     r = int(n4, 4)
+#     if r > 120 and r % 2 == 0:
+#         ans.append(r)
+# print(min(ans))
+
+# print(1024*960*13*160/14680064)
+
+# print(152*32768/1024)
+
+
+# from string import printable as alph
+# def c(n,s):
+#     res = ''
+#     while n:
+#         res += alph[n % s]
+#         n //= s
+#     return res[::-1] if res else '0'
+# ans = []
+# for n in range(1,1000):
+#     a=sum(int(x) for x in c(n,3))
+#     if a%3==0:
+#         r=c(n,3)+'212'
+#     else:
+#         r=c(n,3)+c(a*2,3)
+#     r=int(r,3)
+#     if r>490:
+#         ans.append(r)
+# print(min(ans))
+
+
+# num = 729**8 - 3**18 + 85
+# cnt=0
+#
+# while num > 0:
+#     if num % 9==0: cnt+=1
+#     num //= 9
+# print(cnt)
+
+# num = 283**382 + 9**15 + 2**3
+# d = []
+# while num > 0:
+#     d.append(num % 14)
+#     num //= 14
+# print(abs(d.count(11) - d.count(12))) 
+
 
 
 
